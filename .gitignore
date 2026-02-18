@@ -1,0 +1,6 @@
+V-env/
+venv/
+.vscode/
+__pycache__/
+*.pyc
+*.db
